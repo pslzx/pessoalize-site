@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pessoalize | Atendimento, vendas e acessibilidade</title>
+<meta name="description" content="Call center e BPO para marcas que querem um parceiro que conheça o negócio de verdade. Atendimento e SAC, vendas, acessibilidade em Libras e IA com segurança.">
+<link rel="canonical" href="https://pessoalize.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Pessoalize">
+<meta property="og:title" content="Pessoalize | Atendimento, vendas e acessibilidade">
+<meta property="og:description" content="Call center e BPO para marcas que querem um parceiro que conheça o negócio de verdade. Atendimento e SAC, vendas, acessibilidade em Libras e IA com segurança.">
+<meta property="og:url" content="https://pessoalize.com/">
+<meta property="og:image" content="https://pessoalize.com/assets/og-pessoalize.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1B183B">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Red+Hat+Display:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F3EC}
+a{color:#1B183B}a:hover{color:#C42F74}
+.pz h1,.pz h2,.pz h3,.pz h4{font-family:'Poppins',sans-serif;font-weight:600;margin:0;letter-spacing:-0.01em}
+.pz p{margin:0}
+.pz input,.pz textarea,.pz select{font-family:'Red Hat Display',sans-serif;font-size:16px}
+.pz-dark a{color:#EDECE2}.pz-dark a:hover{color:#FFB04D}
+
+/* superfícies */
+.pz-glass{background:rgba(255,255,255,.62);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.85);box-shadow:0 10px 40px rgba(27,24,59,.08)}
+.pz-gborder{border:2px solid transparent;background:linear-gradient(#FFFFFF,#FFFFFF) padding-box,linear-gradient(100deg,#FFB04D,#E74690 50%,#9279E7) border-box}
+.pz-glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+
+/* micro-interações */
+.pz-btn{transition:transform .25s ease,box-shadow .25s ease}
+.pz-btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(27,24,59,.18)}
+.pz-lift{transition:transform .35s ease,box-shadow .35s ease}
+.pz-lift:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(27,24,59,.12)}
+.pz-chip{transition:background .2s ease,transform .2s ease;cursor:pointer}
+.pz-chip:hover{background:#FFFFFF;transform:translateY(-1px)}
+.pz-faq summary{cursor:pointer;list-style:none}
+.pz-faq summary::-webkit-details-marker{display:none}
+.pz-faq[open] .pz-plus{transform:rotate(45deg)}
+.pz-plus{transition:transform .3s ease}
+
+.pz-logos>div{flex:0 0 136px}.pz-logo{filter:grayscale(1);opacity:.55;transition:filter .3s ease,opacity .3s ease}
+.pz-logo:hover{filter:none;opacity:1}
+/* hero */
+@keyframes pzPop{0%{opacity:0;transform:scale(.5) translateY(50px)}70%{opacity:1;transform:scale(1.04) translateY(-4px)}100%{opacity:1;transform:none}}
+@keyframes pzFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes pzDraw{to{stroke-dashoffset:0}}
+@keyframes pzFadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes pzBadge{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes pzBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pzDrift{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-20px)}}
+.pz-pop1{animation:pzPop .9s cubic-bezier(.34,1.56,.64,1) .25s both}
+.pz-pop2{animation:pzPop .9s cubic-bezier(.34,1.56,.64,1) .45s both}
+.pz-pop3{animation:pzPop .9s cubic-bezier(.34,1.56,.64,1) .65s both}
+.pz-f1{animation:pzFloat 6s ease-in-out 1.4s infinite}
+.pz-f2{animation:pzFloat 7s ease-in-out 1.8s infinite}
+.pz-f3{animation:pzFloat 5.5s ease-in-out 2.1s infinite}
+.pz-b1{animation:pzBadge .6s ease 1.3s both}
+.pz-b2{animation:pzBadge .6s ease 1.6s both}
+.pz-b3{animation:pzBadge .6s ease 1.9s both}
+.pz-fu1{animation:pzFadeUp .8s ease .1s both}
+.pz-fu2{animation:pzFadeUp .8s ease .8s both}
+.pz-fu3{animation:pzFadeUp .8s ease 1s both}
+.pz-under{stroke-dasharray:420;stroke-dashoffset:420;animation:pzDraw 1s ease 1.1s forwards}
+.pz-caret{display:inline-block;width:2px;height:20px;background:#E74690;vertical-align:middle;animation:pzBlink 1s steps(1) infinite}
+.pz-drift{animation:pzDrift 18s ease-in-out infinite}
+
+/* chat ao vivo */
+@keyframes pzC1{0%,2%{opacity:0;transform:translateY(12px)}6%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes pzC2{0%,16%{opacity:0;transform:translateY(12px)}20%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes pzC3{0%,32%{opacity:0;transform:translateY(12px)}36%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes pzC4{0%,46%{opacity:0;transform:scale(.85)}50%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes pzC5{0%,60%{opacity:0;transform:translateY(12px)}64%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes pzDots{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes pzPulse{0%{box-shadow:0 0 0 0 rgba(231,70,144,.5)}100%{box-shadow:0 0 0 12px rgba(231,70,144,0)}}
+.pz-c1{animation:pzC1 16s ease infinite}
+.pz-c2{animation:pzC2 16s ease infinite}
+.pz-c3{animation:pzC3 16s ease infinite}
+.pz-c4{animation:pzC4 16s ease infinite}
+.pz-c5{animation:pzC5 16s ease infinite}
+.pz-dot{animation:pzDots 1.2s ease infinite}
+.pz-dot2{animation:pzDots 1.2s ease .2s infinite}
+.pz-dot3{animation:pzDots 1.2s ease .4s infinite}
+.pz-pulse{animation:pzPulse 1.8s ease-out infinite}
+
+/* entrada ao rolar */
+@supports (animation-timeline: view()){
+@keyframes pzRise{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
+@keyframes pzZoom{from{opacity:.4;transform:scale(.92)}to{opacity:1;transform:none}}
+@keyframes pzGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.pz-rv{animation:pzRise linear both;animation-timeline:view();animation-range:entry 0% cover 25%}
+.pz-sl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:pzSl 18s ease-in-out infinite}.pz-sl:first-child{opacity:1}@keyframes pzSl{0%{opacity:0;transform:scale(1.02)}6%{opacity:1}33%{opacity:1}40%{opacity:0;transform:scale(1.1)}100%{opacity:0;transform:scale(1.1)}}.pz-case{display:flex;flex-direction:column}.pz-case-b{display:flex;flex-direction:column;gap:16px;flex:1}.pz-case-m{margin-top:auto}@supports (grid-template-rows:subgrid){.pz-case{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}.pz-case-b{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:16px}.pz-case-m{margin-top:0}}.pz-case-n{font-family:'Poppins',sans-serif;font-size:20px;line-height:26px;white-space:nowrap}.pz-case-l{font-size:12px;line-height:16px;min-height:32px;color:#4A4766}.pz-zoom{animation:pzZoom linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+.pz-line{transform-origin:left;animation:pzGrow linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
+}
+
+.pz-nav-cta{display:none}@media (max-width: 600px){.pz-hcta{display:none !important}.pz-nav .pz-nav-cta{display:block}}
+@media (max-width: 960px){.pz-nav{display:none !important}.pz-burger{display:flex !important}.pz-badge{display:none !important}}
+@media (max-width: 720px){.pz-h0{font-size:46px !important;line-height:52px !important}.pz-h1{font-size:36px !important;line-height:42px !important}.pz-sec{padding-top:80px !important;padding-bottom:80px !important}}
+@media (prefers-reduced-motion: reduce){.pz *,.pz *::before,.pz *::after{animation:none !important;transition:none !important}.pz-under{stroke-dashoffset:0}}
+@media (max-width: 600px){.pz footer{padding-bottom:104px !important}}
+
+.pz-head-in{position:relative}
+@media (max-width: 960px){.pz-nav.pz-open{display:flex !important;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;align-items:flex-start;gap:4px !important;padding:16px 20px;border-radius:24px;background:#FFFFFF;box-shadow:0 20px 40px rgba(27,24,59,.15)}.pz-nav.pz-open a{padding:10px 4px;font-size:17px}}
+</style>
+</head>
+<body>
+<div class="pz" style="width: 100%; font-family: 'Red Hat Display', sans-serif; color: #1B183B; background: #F4F3EC; overflow-x: clip">
+
+<!-- HEADER -->
+<header style="position: relative; z-index: 10; padding: 18px 24px">
+<div class="pz-glass pz-head-in" style="max-width: 1240px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 12px 14px 12px 24px; border-radius: 999px">
+<a href="/" aria-label="Pessoalize, página inicial" style="display: flex"><img src="/assets/38ff86121a.svg" alt="Pessoalize" style="height: 34px; width: auto; display: block"></a>
+<nav class="pz-nav" aria-label="Principal" style="display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 600">
+<a href="#servicos" style="text-decoration: none">O que fazemos</a>
+<a href="#ia" style="text-decoration: none">IA</a>
+<a href="#como" style="text-decoration: none">Como trabalhamos</a>
+<a href="#cases" style="text-decoration: none">Cases</a>
+<a href="#quem" style="text-decoration: none">Quem somos</a>
+<a href="https://pessoalize.enlizt.me/" target="_blank" rel="noopener" style="text-decoration: none">Trabalhe conosco</a>
+<button type="button" data-wa="header" class="pz-nav-cta" style="border: 0; background: none; padding: 10px 4px; font-family: 'Red Hat Display', sans-serif; font-size: 17px; font-weight: 700; color: #6A4FD0; cursor: pointer">Fale com a gente no WhatsApp</button>
+</nav>
+<div style="display: flex; align-items: center; gap: 10px">
+<button type="button" data-wa="header" class="pz-btn pz-hcta" style="display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: #1B183B; color: #FFFFFF; font-family: 'Red Hat Display', sans-serif; font-weight: 700; font-size: 15px; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Fale com a gente</button>
+<button type="button" class="pz-burger" aria-label="Abrir menu" aria-expanded="false" style="display: none; width: 44px; height: 44px; align-items: center; justify-content: center; background: transparent; border: 0; cursor: pointer; padding: 0">
+<svg width="26" height="18" viewBox="0 0 26 18" fill="none" stroke="#1B183B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M2 2h22M2 9h22M2 16h22"/></svg>
+</button>
+</div>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="topo" class="pz-sec" style="position: relative; padding: 56px 24px 96px">
+<div aria-hidden="true" class="pz-glow pz-drift" style="width: 520px; height: 520px; background: #9279E7; opacity: .35; right: -80px; top: -120px"></div>
+<div aria-hidden="true" class="pz-glow" style="width: 420px; height: 420px; background: #FFB04D; opacity: .35; left: -140px; top: 160px"></div>
+<div aria-hidden="true" class="pz-glow pz-drift" style="width: 380px; height: 380px; background: #E74690; opacity: .22; left: 42%; bottom: -160px"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<p class="pz-fu1" style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C42F74">Atendimento, vendas e acessibilidade</p>
+<h1 class="pz-h0 pz-fu1" style="font-size: 78px; line-height: 84px">Você é <span style="position: relative; display: inline-block">único,<svg aria-hidden="true" viewBox="0 0 300 30" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -10px; width: 100%; height: 22px; overflow: visible"><path class="pz-under" d="M4 20 C 70 4, 150 4, 296 16" fill="none" stroke="#E74690" stroke-width="7" stroke-linecap="round"/></svg></span><br><span class="pz-fu2" style="display: inline-block; color: #6A4FD0">a gente também.</span></h1>
+<p class="pz-fu3" style="font-size: 20px; line-height: 31px; max-width: 540px; color: #4A4766">Para marcas que querem um parceiro que conheça o seu negócio de verdade, e não mais uma linha na carteira de um BPO gigante.</p>
+<div class="pz-fu3 pz-gborder" style="display: flex; flex-direction: column; gap: 14px; padding: 10px; border-radius: 24px; box-shadow: 0 16px 40px rgba(146,121,231,.22); max-width: 600px">
+<div style="display: flex; align-items: center; gap: 10px">
+<label for="pz-desafio" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Conte o desafio da sua operação</label>
+<span aria-hidden="true" style="flex: none; width: 34px; height: 34px; border-radius: 50%; margin-left: 6px; background: linear-gradient(135deg,#FFB04D,#E74690 60%,#9279E7)"></span>
+<div style="position: relative; flex: 1; min-width: 0">
+<input id="pz-desafio" type="text" autocomplete="off" style="width: 100%; box-sizing: border-box; min-height: 48px; border: 0; outline: none; background: transparent; color: #1B183B; font-size: 17px; padding: 0 4px">
+<span aria-hidden="true" id="pz-ph" style="position: absolute; left: 4px; top: 50%; transform: translateY(-50%); font-size: 17px; color: #7A7794; white-space: nowrap; pointer-events: none; overflow: hidden; max-width: 100%"><span id="pz-ph-t"></span><span class="pz-caret"></span></span>
+</div>
+<button type="button" data-wa="hero" class="pz-btn" style="flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px; border: 0; border-radius: 16px; background: #1B183B; color: #FFFFFF; font-family: 'Red Hat Display', sans-serif; font-weight: 700; font-size: 15px; cursor: pointer">Começar<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+<p style="display: flex; align-items: center; gap: 8px; margin: 0 0 4px; padding: 10px 10px 0 12px; border-top: 1px solid #ECEBF2; font-size: 13px; color: #7A7794"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1FA855" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Sua mensagem continua no nosso WhatsApp.</p>
+</div>
+<div class="pz-fu3" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; max-width: 600px">
+<button type="button" class="pz-chip" data-sug="0" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(27,24,59,.12); background: rgba(255,255,255,.55); color: #1B183B; font-family: 'Red Hat Display', sans-serif; font-size: 14px; font-weight: 500; text-align: left">SAC que não engrena<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9279E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></button><button type="button" class="pz-chip" data-sug="1" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(27,24,59,.12); background: rgba(255,255,255,.55); color: #1B183B; font-family: 'Red Hat Display', sans-serif; font-size: 14px; font-weight: 500; text-align: left">Terceirizar vendas B2B<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9279E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></button><button type="button" class="pz-chip" data-sug="2" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(27,24,59,.12); background: rgba(255,255,255,.55); color: #1B183B; font-family: 'Red Hat Display', sans-serif; font-size: 14px; font-weight: 500; text-align: left">Atendimento em Libras<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9279E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></button><button type="button" class="pz-chip" data-sug="3" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(27,24,59,.12); background: rgba(255,255,255,.55); color: #1B183B; font-family: 'Red Hat Display', sans-serif; font-size: 14px; font-weight: 500; text-align: left">IA com atendimento humano<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9279E7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></button>
+</div>
+</div>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; align-items: flex-end; justify-content: center; gap: 16px; position: relative; padding: 40px 0 20px">
+<div class="pz-f1" style="flex: 0 1 30%; margin-bottom: 40px"><div class="pz-pop1" style="aspect-ratio: 0.72; border-radius: 28px; overflow: hidden; background: #FFB04D; box-shadow: 0 20px 40px rgba(27,24,59,.14)"><img src="/assets/6ddb9994fa.jpg" alt="Pessoa sorrindo fazendo sinal de ok" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block"></div></div>
+<div class="pz-f2" style="flex: 0 1 40%; margin-bottom: 96px"><div class="pz-pop2" style="aspect-ratio: 0.86; border-radius: 28px; overflow: hidden; background: #E74690; box-shadow: 0 20px 40px rgba(27,24,59,.14)"><img src="/assets/b652156610.jpg" alt="Pessoa sorrindo apontando" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block"></div></div>
+<div class="pz-f3" style="flex: 0 1 30%"><div class="pz-pop3" style="aspect-ratio: 0.8; border-radius: 28px; overflow: hidden; background: #2B75E2; box-shadow: 0 20px 40px rgba(27,24,59,.14)"><img src="/assets/af7c98d58c.jpg" alt="Pessoa sorrindo fazendo coração com as mãos" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block"></div></div>
+<div class="pz-badge pz-b1 pz-glass" style="position: absolute; left: -6%; top: 34%; display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 10px; border-radius: 16px; font-size: 14px; font-weight: 700"><span style="width: 30px; height: 30px; border-radius: 10px; background: #9279E7; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="6.8" r="1.4" fill="#1B183B" stroke="none"/><path d="M6.8 9.6l5.2 1.1 5.2-1.1"/><path d="M12 10.7v3.6"/><path d="M12 14.3l-2.6 4.4"/><path d="M12 14.3l2.6 4.4"/></svg></span>Libras e acessibilidade</div>
+<div class="pz-badge pz-b2 pz-glass" style="position: absolute; right: -4%; top: 6%; display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 10px; border-radius: 16px; font-size: 14px; font-weight: 700"><span style="width: 30px; height: 30px; border-radius: 50%; background: #FFB04D; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>Time dedicado à sua marca</div>
+<div class="pz-badge pz-b3 pz-glass" style="position: absolute; right: 4%; bottom: -6px; display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 10px; border-radius: 16px; font-size: 14px; font-weight: 700"><span class="pz-pulse" style="width: 12px; height: 12px; margin: 0 4px 0 6px; border-radius: 50%; background: #E74690"></span>IA e pessoas na mesma operação</div>
+</div>
+</div>
+</section>
+
+<!-- LOGOS -->
+<section style="padding: 8px 24px 72px">
+<div class="pz-rv" style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; align-items: center">
+<p style="display: flex; align-items: center; gap: 14px; font-size: 15px; font-weight: 500; color: #4A4766"><span style="width: 48px; height: 1px; background: rgba(27,24,59,.2)"></span>Marcas que confiam suas operações à Pessoalize<span style="width: 48px; height: 1px; background: rgba(27,24,59,.2)"></span></p>
+<div class="pz-logos" style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px">
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/3fdc85ed27.png" alt="Banco BV" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/f5ba81f728.png" alt="C6 Bank" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/d719df404f.png" alt="Nubank" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/b1fec00c6f.png" alt="Carrefour" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/e4c21be852.png" alt="Unilever" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/2d7029e26c.png" alt="Magalu" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/a1e82163bf.png" alt="Nike" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/c45fa116b1.png" alt="Mercado Livre" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/6638132da6.png" alt="PicPay" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/3087b2370b.png" alt="Stone" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/9da268a9be.png" alt="B3" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/7f6f868d73.png" alt="GOL" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/5d57a14d70.png" alt="Smiles" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/b557e2631c.png" alt="Casas Bahia" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/a243e0c784.png" alt="Aegea" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/5a7ae65a42.png" alt="Mapfre" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/6d1d91d127.png" alt="Sicredi" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/818cb8d839.png" alt="Unimed" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/2195211d34.png" alt="Unimed CNU" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/f7dd37e4ef.png" alt="Unimed Natal" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/fa74f7e452.png" alt="Friboi" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/4f29493792.png" alt="Rio Quente" style="max-height: 50px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/96a376900f.png" alt="Costa do Sauípe" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/b714df35ac.png" alt="Centauro" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/5458d6ead4.png" alt="Reserva" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/9b516e1d07.png" alt="Banco BMG" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/f9bc3f2f0e.png" alt="Conta Azul" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/e6e07c4ea3.png" alt="Certisign" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/4058ae4f75.png" alt="Unifique" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/abe3e2f37a.png" alt="Conexa Saúde" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/ef1e6d5cc8.png" alt="Credsystem" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+<div style="height: 72px; display: flex; align-items: center; justify-content: center"><img class="pz-logo" src="/assets/f0f8db0e56.png" alt="Vivara" style="max-height: 40px; max-width: 118px; width: auto; height: auto"></div>
+</div>
+</div>
+</section>
+
+<!-- DIFERENCIAL -->
+<section class="pz-sec" style="position: relative; padding: 104px 24px">
+<div aria-hidden="true" class="pz-glow" style="width: 460px; height: 460px; background: #FFB04D; opacity: .28; right: -120px; top: 40px"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 52px">
+<div class="pz-rv" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px; max-width: 680px">
+<p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C42F74">Por que a Pessoalize</p>
+<h2 class="pz-h1" style="font-size: 58px; line-height: 64px">Sua marca não vira número.</h2>
+</div>
+<p style="flex: 1 1 380px; font-size: 19px; line-height: 30px; max-width: 470px; color: #4A4766">Nos grandes BPOs, uma operação como a sua disputa atenção com centenas de outras. Aqui ela é prioridade da diretoria, do primeiro dia ao último relatório.</p>
+</div>
+<div class="pz-zoom" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+<div style="border-radius: 28px; padding: 36px; background: rgba(27,24,59,.04); border: 1px solid rgba(27,24,59,.08); display: flex; flex-direction: column; gap: 20px">
+<p style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 20px; color: #7A7794">O BPO massivo</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 18px; font-size: 17px; line-height: 25px; color: #7A7794">
+<li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: #ECEBF2; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A88A0" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span style="padding-top: 2px">Sua prioridade depende do seu tamanho</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: #ECEBF2; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A88A0" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span style="padding-top: 2px">Personalização no discurso, roteiro padrão na entrega</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: #ECEBF2; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A88A0" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span style="padding-top: 2px">IA de uso geral, para cortar custo, não para melhorar o negócio</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: #ECEBF2; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8A88A0" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span style="padding-top: 2px">Muita burocracia e pouca flexibilidade</span></li>
+</ul>
+</div>
+<div class="pz-glass" style="border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 24px 60px rgba(146,121,231,.22)">
+<p style="display: flex; align-items: center; gap: 10px"><img src="/assets/38ff86121a.svg" alt="Pessoalize" style="height: 26px; width: auto"></p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 18px; font-size: 17px; line-height: 25px; font-weight: 500">
+<li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: #EFEAFF; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6A4FD0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span style="padding-top: 2px">Sua operação tem dono e diretoria por perto</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: #EFEAFF; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6A4FD0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span style="padding-top: 2px">Imersão na cultura e no tom da sua marca</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: #EFEAFF; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6A4FD0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span style="padding-top: 2px">IA de uso específico, para liberar o time para o que importa</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 9px; background: #EFEAFF; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6A4FD0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span style="padding-top: 2px">Adaptamos o processo para atender você</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- AMBIENTE -->
+<section class="pz-sec" style="padding: 40px 24px 104px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div class="pz-zoom" style="flex: 1 1 540px; min-width: 0; aspect-ratio: 1.45; border-radius: 32px; position: relative; overflow: hidden; background: #1B183B"><img class="pz-sl" src="/assets/998f793cf1.jpg" alt="Open space da operação da Pessoalize com atendentes em suas estações" style="animation-delay: 0s"><img class="pz-sl" src="/assets/82649ac2ff.jpg" alt="Time da Pessoalize atendendo no open space" style="animation-delay: 6s"><img class="pz-sl" src="/assets/3574d46e46.jpg" alt="Visão do salão de atendimento da Pessoalize" style="animation-delay: 12s"></div>
+<div class="pz-rv" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C42F74">Nossas unidades</p>
+<h2 class="pz-h1" style="font-size: 50px; line-height: 56px">Um lugar que dá gosto de trabalhar.</h2>
+<p style="font-size: 19px; line-height: 30px; color: #4A4766">Ambientes open space, claros e pensados para quem atende. Gente bem cuidada atende melhor, e isso aparece nos seus indicadores.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span class="pz-glass" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 15px"><span class="pz-pulse" style="width: 10px; height: 10px; border-radius: 50%; background: #E74690"></span>Florianópolis · SC</span>
+<span class="pz-glass" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 15px"><span class="pz-pulse" style="width: 10px; height: 10px; border-radius: 50%; background: #E74690"></span>São Paulo · SP</span>
+<span class="pz-glass" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 15px"><span class="pz-pulse" style="width: 10px; height: 10px; border-radius: 50%; background: #E74690"></span>Taquari · RS</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="pz-sec" style="position: relative; padding: 104px 24px; background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 52px">
+<div class="pz-rv" style="display: flex; flex-direction: column; gap: 18px; max-width: 720px">
+<p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C42F74">O que fazemos</p>
+<h2 class="pz-h1" style="font-size: 58px; line-height: 64px">Quatro frentes, o mesmo cuidado.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px">
+<div class="pz-lift pz-rv" style="background: #FFB04D; color: #1B183B; border-radius: 28px; padding: 32px 26px 28px; display: flex; flex-direction: column; gap: 16px">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,.4); display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.7 2.7 0 0 0 16 4a2.8 2.8 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg></span>
+<h3 style="font-size: 24px; line-height: 30px">Atendimento e SAC</h3>
+<p style="font-size: 16px; line-height: 25px">SAC completo em todos os canais, 24x7, em português, inglês ou espanhol.</p>
+<div style="margin-top: auto; min-height: 108px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; padding-top: 18px; border-top: 1px solid rgba(27,24,59,.2)"><div style="display: flex; flex-direction: column; align-items: center; gap: 12px"><div style="display: flex; justify-content: center; gap: 8px"><span title="Telefone" style="width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-label="Telefone" role="img"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span title="WhatsApp" style="width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-label="WhatsApp" role="img"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.3z"/><path d="M9.2 8.3c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c-.1.2-.1.4 0 .6.6 1.1 1.5 2 2.6 2.6.2.1.4.1.6 0l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.2.1.4.3.4.5v.5c0 .3-.2.6-.5.8-.6.4-1.4.6-2.2.4-2.6-.7-4.6-2.7-5.3-5.3-.2-.8 0-1.6.4-2.3z" fill="#1B183B" stroke="none"/></svg></span><span title="Chat" style="width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-label="Chat" role="img"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg></span><span title="E-mail" style="width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-label="E-mail" role="img"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span></div><div style="display: flex; justify-content: center; gap: 6px"><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 26px; padding: 0 9px; border-radius: 8px; background: #1B183B; color: #FFFFFF; font-size: 12px; font-weight: 700; letter-spacing: .04em">PT</span><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 26px; padding: 0 9px; border-radius: 8px; background: #1B183B; color: #FFFFFF; font-size: 12px; font-weight: 700; letter-spacing: .04em">EN</span><span style="display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 26px; padding: 0 9px; border-radius: 8px; background: #1B183B; color: #FFFFFF; font-size: 12px; font-weight: 700; letter-spacing: .04em">ES</span></div></div></div>
+</div>
+<div class="pz-lift pz-rv" style="background: #E74690; color: #1B183B; border-radius: 28px; padding: 32px 26px 28px; display: flex; flex-direction: column; gap: 16px">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,.35); display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
+<h3 style="font-size: 24px; line-height: 30px">Negócios</h3>
+<p style="font-size: 16px; line-height: 25px">Vendas para o consumidor final e para empresas, com time treinado no seu produto e meta acompanhada de perto.</p>
+<div style="margin-top: auto; min-height: 108px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; padding-top: 18px; border-top: 1px solid rgba(27,24,59,.2)"><div style="display: flex; justify-content: center; gap: 14px"><span style="width: 52px; height: 52px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center; font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 700">B2C</span><span style="width: 52px; height: 52px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center; font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 700">B2B</span></div></div>
+</div>
+<div class="pz-lift pz-rv" style="background: #9279E7; color: #1B183B; border-radius: 28px; padding: 32px 26px 28px; display: flex; flex-direction: column; gap: 16px">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,.35); display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="6.8" r="1.4" fill="#1B183B" stroke="none"/><path d="M6.8 9.6l5.2 1.1 5.2-1.1"/><path d="M12 10.7v3.6"/><path d="M12 14.3l-2.6 4.4"/><path d="M12 14.3l2.6 4.4"/></svg></span>
+<h3 style="font-size: 24px; line-height: 30px">Acessibilidade</h3>
+<p style="font-size: 16px; line-height: 25px">Libras com profissionais surdos, validação facial assistida por vídeo e plataforma de acessibilidade para sites. Para pessoas com deficiência, idosas ou com pouca familiaridade digital.</p>
+<div style="margin-top: auto; min-height: 108px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; padding-top: 18px; border-top: 1px solid rgba(27,24,59,.2)"><div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px"><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center"><span style="width: 44px; height: 44px; border-radius: 50%; background: #C9BCF3; display: flex; align-items: center; justify-content: center"><img src="/assets/7744d93323.png" alt="" style="width: 30px; height: 30px; display: block"></span><span style="font-size: 12px; font-weight: 700; line-height: 15px">Libras</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center"><span style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.9 9.9a3 3 0 1 0 4.2 4.2"/><path d="M10.7 5.1A10.4 10.4 0 0 1 12 5c7 0 10 7 10 7a13 13 0 0 1-1.7 2.7"/><path d="M6.6 6.6A13.5 13.5 0 0 0 2 12s3 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M2 2l20 20"/></svg></span><span style="font-size: 12px; font-weight: 700; line-height: 15px">Visual</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center"><span style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M12 18V5"/></svg></span><span style="font-size: 12px; font-weight: 700; line-height: 15px">Intelectual</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center"><span style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,.5); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="4" r="1"/><path d="m18 19 1-7-6 1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/></svg></span><span style="font-size: 12px; font-weight: 700; line-height: 15px">Motora</span></span></div></div>
+</div>
+<div class="pz-lift pz-rv" style="background: #2160C4; color: #FFFFFF; border-radius: 28px; padding: 32px 26px 28px; display: flex; flex-direction: column; gap: 16px">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: rgba(255,255,255,.2); display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+<h3 style="font-size: 24px; line-height: 30px">Canais de conflito</h3>
+<p style="font-size: 16px; line-height: 25px">Tratamos as reclamações onde elas aparecem, com prazo, tom certo e foco em resolver. É onde a reputação da sua marca está em jogo.</p>
+<div style="margin-top: auto; min-height: 108px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.28)"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px"><span style="display: flex; align-items: center; justify-content: center; height: 34px; border-radius: 10px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); font-size: 13px; font-weight: 700">Reclame Aqui</span><span style="display: flex; align-items: center; justify-content: center; height: 34px; border-radius: 10px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); font-size: 13px; font-weight: 700">Gov.br</span><span style="display: flex; align-items: center; justify-content: center; height: 34px; border-radius: 10px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); font-size: 13px; font-weight: 700">Ouvidoria</span><span style="display: flex; align-items: center; justify-content: center; height: 34px; border-radius: 10px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); font-size: 13px; font-weight: 700">Procon</span></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- IA (seção escura) -->
+<section id="ia" class="pz-sec pz-dark" style="position: relative; padding: 112px 24px; background: #1B183B; color: #EDECE2">
+<div aria-hidden="true" class="pz-glow" style="width: 520px; height: 520px; background: #9279E7; opacity: .28; right: -140px; top: -120px"></div>
+<div aria-hidden="true" class="pz-glow" style="width: 380px; height: 380px; background: #E74690; opacity: .16; left: -120px; bottom: -100px"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div class="pz-rv" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px; max-width: 700px">
+<p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #FFB04D">IA no dia a dia</p>
+<h2 class="pz-h1" style="font-size: 58px; line-height: 64px">A IA resolve o repetitivo. A gente cuida do resto.</h2>
+</div>
+<p style="flex: 1 1 360px; font-size: 19px; line-height: 30px; max-width: 460px; color: rgba(237,236,226,.82)">Não colocamos robô no lugar de gente para cortar custo. Usamos IA com segurança e critério, e você acompanha nos números o que ela resolveu e o que passou para o time.</p>
+</div>
+<div class="pz-zoom" style="border-radius: 28px; padding: 10px; background: linear-gradient(120deg, rgba(255,176,77,.55), rgba(231,70,144,.55) 50%, rgba(146,121,231,.65)); box-shadow: 0 30px 80px rgba(0,0,0,.35)">
+<div role="img" aria-label="Exemplo de atendimento: o agente de IA atende pelo WhatsApp, o cliente pede uma pessoa e o caso passa para a atendente Ana com o resumo" style="border-radius: 20px; background: #FFFFFF; color: #1B183B; display: flex; flex-wrap: wrap; overflow: hidden; min-height: 460px">
+<div style="flex: 1 1 260px; max-width: 320px; border-right: 1px solid #ECEBF2; display: flex; flex-direction: column">
+<div style="padding: 18px 20px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 16px; border-bottom: 1px solid #ECEBF2">Conversas</div>
+<div style="padding: 14px 20px; display: flex; gap: 12px; align-items: center; background: #F4F1FF; border-left: 3px solid #9279E7"><span style="width: 38px; height: 38px; border-radius: 50%; background: #FFB04D; flex: none"></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 14px">Mariana C.</strong><span style="font-size: 13px; color: #7A7794; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Produto chegou com defeito</span></span></div>
+<div style="padding: 14px 20px; display: flex; gap: 12px; align-items: center"><span style="width: 38px; height: 38px; border-radius: 50%; background: #E74690; flex: none"></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 14px">Rafael T.</strong><span style="font-size: 13px; color: #7A7794">2ª via resolvida pela IA</span></span></div>
+<div style="padding: 14px 20px; display: flex; gap: 12px; align-items: center"><span style="width: 38px; height: 38px; border-radius: 50%; background: #2B75E2; flex: none"></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 14px">Joana P.</strong><span style="font-size: 13px; color: #7A7794">Atendimento em Libras</span></span></div>
+<div style="padding: 14px 20px; display: flex; gap: 12px; align-items: center"><span style="width: 38px; height: 38px; border-radius: 50%; background: #9279E7; flex: none"></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 14px">Carlos M.</strong><span style="font-size: 13px; color: #7A7794">Proposta enviada</span></span></div>
+</div>
+<div style="flex: 999 1 380px; min-width: 0; display: flex; flex-direction: column">
+<div style="padding: 14px 22px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ECEBF2">
+<div style="display: flex; align-items: center; gap: 12px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #FFB04D"></span><span style="display: flex; flex-direction: column"><strong style="font-size: 14px">Mariana C.</strong><span style="font-size: 12px; color: #7A7794">WhatsApp · exemplo</span></span></div>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: #6A4FD0; background: #F4F1FF; padding: 6px 12px; border-radius: 999px"><span class="pz-pulse" style="width: 8px; height: 8px; border-radius: 50%; background: #E74690"></span>ao vivo</span>
+</div>
+<div style="flex: 1; padding: 22px; display: flex; flex-direction: column; gap: 12px; background: #FBFAFD">
+<div class="pz-c1" style="align-self: flex-start; max-width: 78%; background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 16px 16px 16px 4px; padding: 11px 15px; font-size: 15px; line-height: 22px">Oi! Quero mudar a data de entrega do meu pedido.</div>
+<div class="pz-c2" style="align-self: flex-end; max-width: 80%; display: flex; flex-direction: column; align-items: flex-end; gap: 4px"><span style="font-size: 12px; font-weight: 700; color: #6A4FD0">Agente de IA</span><div style="background: #EFEAFF; border-radius: 16px 16px 4px 16px; padding: 11px 15px; font-size: 15px; line-height: 22px">Claro! Achei seu pedido. Posso remarcar para quinta ou sexta. Qual fica melhor?</div></div>
+<div class="pz-c3" style="align-self: flex-start; max-width: 78%; background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 16px 16px 16px 4px; padding: 11px 15px; font-size: 15px; line-height: 22px">Na verdade o produto chegou com defeito. Queria falar com alguém.</div>
+<div class="pz-c4" style="align-self: center; display: inline-flex; align-items: center; gap: 8px; background: #FFF3E2; color: #8A4B00; border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 700">Transferido para Ana · resumo do caso enviado</div>
+<div class="pz-c5" style="align-self: flex-end; max-width: 80%; display: flex; flex-direction: column; align-items: flex-end; gap: 4px"><span style="font-size: 12px; font-weight: 700; color: #C42F74">Ana · Pessoalize</span><div style="background: #FDE6F0; border-radius: 16px 16px 4px 16px; padding: 11px 15px; font-size: 15px; line-height: 22px">Oi, aqui é a Ana! Já vi tudo o que aconteceu, não precisa repetir. Vou resolver com você agora.</div></div>
+<div style="margin-top: auto; display: flex; gap: 6px" aria-hidden="true"><span class="pz-dot" style="width: 7px; height: 7px; border-radius: 50%; background: #9279E7"></span><span class="pz-dot2" style="width: 7px; height: 7px; border-radius: 50%; background: #9279E7"></span><span class="pz-dot3" style="width: 7px; height: 7px; border-radius: 50%; background: #9279E7"></span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="pz-rv" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: center"><button type="button" data-wa="ia" class="pz-btn" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border: 0; border-radius: 999px; background: linear-gradient(100deg,#FFB04D,#E74690 55%,#9279E7); color: #1B183B; font-family: 'Red Hat Display', sans-serif; font-weight: 700; font-size: 17px; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Fale com a gente no WhatsApp</button></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div class="pz-rv" style="border-radius: 22px; padding: 26px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); display: flex; flex-direction: column; gap: 10px"><h3 style="font-size: 19px; line-height: 26px">Cérebro da sua marca</h3><p style="font-size: 15px; line-height: 24px; color: rgba(237,236,226,.78)">Uma base única com produtos, regras e tom de voz, que abastece pessoas e agentes.</p></div>
+<div class="pz-rv" style="border-radius: 22px; padding: 26px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); display: flex; flex-direction: column; gap: 10px"><h3 style="font-size: 19px; line-height: 26px">Agentes de voz e WhatsApp</h3><p style="font-size: 15px; line-height: 24px; color: rgba(237,236,226,.78)">Resolvem o repetitivo e passam para uma pessoa, com o resumo do caso, quando a conversa pede.</p></div>
+<div class="pz-rv" style="border-radius: 22px; padding: 26px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); display: flex; flex-direction: column; gap: 10px"><h3 style="font-size: 19px; line-height: 26px">Speech analytics</h3><p style="font-size: 15px; line-height: 24px; color: rgba(237,236,226,.78)">Lê as conversas para achar motivos de contato, riscos e oportunidades, sem amostragem.</p></div>
+<div class="pz-rv" style="border-radius: 22px; padding: 26px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); display: flex; flex-direction: column; gap: 10px"><h3 style="font-size: 19px; line-height: 26px">Dados claros e seguros</h3><p style="font-size: 15px; line-height: 24px; color: rgba(237,236,226,.78)">Dados processados no Brasil, conforme a LGPD, com indicadores abertos para o seu time.</p></div>
+</div>
+</div>
+</section>
+
+<!-- SEGURANÇA E GOVERNANÇA -->
+<section class="pz-sec" style="position: relative; padding: 104px 24px 40px">
+<div aria-hidden="true" class="pz-glow" style="width: 420px; height: 420px; background: #2B75E2; opacity: .14; right: -140px; top: 40px"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div class="pz-rv" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px; max-width: 700px">
+<p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C42F74">Segurança e governança</p>
+<h2 class="pz-h1" style="font-size: 54px; line-height: 60px">Auditados pelos maiores bancos do país.</h2>
+</div>
+<p style="flex: 1 1 360px; font-size: 19px; line-height: 30px; max-width: 460px; color: #4A4766">Seguimos as melhores práticas de segurança da informação e de governança de IA, para que a sua operação esteja protegida em cada interação.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div class="pz-lift pz-rv pz-glass" style="border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 14px"><span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: #EFEAFF; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6A4FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 21h18"/></svg></span><h3 style="font-size: 20px; line-height: 27px">Auditorias de grandes bancos</h3><p style="font-size: 15px; line-height: 24px; color: #4A4766">Nossa operação passa pelas auditorias dos maiores bancos do país.</p></div>
+<div class="pz-lift pz-rv pz-glass" style="border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 14px"><span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: #EFEAFF; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6A4FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3 style="font-size: 20px; line-height: 27px">Segurança da informação</h3><p style="font-size: 15px; line-height: 24px; color: #4A4766">Boas práticas de SI aplicadas às pessoas, aos ambientes e aos sistemas.</p></div>
+<div class="pz-lift pz-rv pz-glass" style="border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 14px"><span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: #EFEAFF; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6A4FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3 style="font-size: 20px; line-height: 27px">Governança de IA</h3><p style="font-size: 15px; line-height: 24px; color: #4A4766">Regras claras sobre onde a IA atua e quando uma pessoa assume a conversa.</p></div>
+<div class="pz-lift pz-rv pz-glass" style="border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 14px"><span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 14px; background: #EFEAFF; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6A4FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h4"/></svg></span><h3 style="font-size: 20px; line-height: 27px">LGPD</h3><p style="font-size: 15px; line-height: 24px; color: #4A4766">Dados pessoais tratados conforme a LGPD, do contrato à última interação.</p></div>
+</div>
+</div>
+</section>
+
+<!-- COMO TRABALHAMOS -->
+<section id="como" class="pz-sec" style="position: relative; padding: 104px 24px">
+<div aria-hidden="true" class="pz-glow" style="width: 440px; height: 440px; background: #9279E7; opacity: .22; left: -140px; top: 60px"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div class="pz-rv" style="display: flex; flex-direction: column; gap: 18px; max-width: 760px">
+<p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C42F74">Como trabalhamos</p>
+<h2 class="pz-h1" style="font-size: 58px; line-height: 64px">Do primeiro café à operação no ar.</h2>
+</div>
+<div aria-hidden="true" class="pz-line" style="height: 4px; border-radius: 4px; background: linear-gradient(90deg,#FFB04D,#E74690 50%,#9279E7)"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div class="pz-lift pz-rv pz-glass" style="border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 15px; color: #C42F74">01</span>
+<h3 style="font-size: 23px; line-height: 30px">Imersão</h3>
+<p style="font-size: 16px; line-height: 25px; color: #4A4766">Vivemos a experiência do seu cliente, conhecemos seu time e aprendemos a língua da sua marca.</p>
+</div>
+<div class="pz-lift pz-rv pz-glass" style="border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 15px; color: #C42F74">02</span>
+<h3 style="font-size: 23px; line-height: 30px">Desenho da operação</h3>
+<p style="font-size: 16px; line-height: 25px; color: #4A4766">Dimensionamento, canais, ferramentas e onde a IA entra. Tudo sob medida, nada de pacote pronto.</p>
+</div>
+<div class="pz-lift pz-rv pz-glass" style="border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 15px; color: #C42F74">03</span>
+<h3 style="font-size: 23px; line-height: 30px">Implantação</h3>
+<p style="font-size: 16px; line-height: 25px; color: #4A4766">Time selecionado e treinado para a sua marca, com acompanhamento próximo nas primeiras semanas.</p>
+</div>
+<div class="pz-lift pz-rv pz-glass" style="border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 15px; color: #C42F74">04</span>
+<h3 style="font-size: 23px; line-height: 30px">Evolução contínua</h3>
+<p style="font-size: 16px; line-height: 25px; color: #4A4766">Indicadores abertos, rituais com o seu time e melhorias medidas mês a mês.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CASES -->
+<section id="cases" class="pz-sec" style="padding: 104px 24px; background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div class="pz-rv" style="display: flex; flex-direction: column; gap: 18px; max-width: 760px">
+<p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C42F74">Cases</p>
+<h2 class="pz-h1" style="font-size: 58px; line-height: 64px">Cada operação, um resultado medido.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 20px">
+<article class="pz-lift pz-rv pz-case" style="border-radius: 28px; border: 1px solid #ECEBF2; background: #FBFAFD; overflow: hidden">
+<div style="padding: 28px 30px 22px; background: linear-gradient(135deg,#E1D9FA,#F4F1FF); display: flex; flex-direction: column; gap: 10px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: #FFFFFF; padding: 6px 10px; border-radius: 999px">Acessibilidade · Banco digital</span>
+<h3 style="font-size: 24px; line-height: 31px">Atendimento para Todos, incluindo de verdade</h3>
+</div>
+<div class="pz-case-b" style="padding: 24px 30px 30px">
+<p style="font-size: 15px; line-height: 24px; color: #4A4766"><strong style="color: #1B183B">Desafio:</strong> pessoas surdas, cegas, com dismorfismo facial ou pouca familiaridade com o digital.</p>
+<p style="font-size: 15px; line-height: 24px; color: #4A4766"><strong style="color: #1B183B">Solução:</strong> atendimento em Libras, validação facial assistida por vídeo e atendimento guiado por vídeo.</p>
+<div class="pz-case-m" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #6A4FD0">+100 mil</strong><span class="pz-case-l">atendimentos acessíveis</span></div>
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #6A4FD0">90%</strong><span class="pz-case-l">NPS</span></div>
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #6A4FD0">+37 p.p.</strong><span class="pz-case-l">de volume ao ano</span></div>
+</div>
+</div>
+</article>
+<article class="pz-lift pz-rv pz-case" style="border-radius: 28px; border: 1px solid #ECEBF2; background: #FBFAFD; overflow: hidden">
+<div style="padding: 28px 30px 22px; background: linear-gradient(135deg,#FDDDEB,#FFF0F6); display: flex; flex-direction: column; gap: 10px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: #FFFFFF; padding: 6px 10px; border-radius: 999px">Negócios · Banco</span>
+<h3 style="font-size: 24px; line-height: 31px">Meritocracia Inteligente no Televendas</h3>
+</div>
+<div class="pz-case-b" style="padding: 24px 30px 30px">
+<p style="font-size: 15px; line-height: 24px; color: #4A4766"><strong style="color: #1B183B">Desafio:</strong> clareza na distribuição das metas, reclamação constante de que o mailing era ruim.</p>
+<p style="font-size: 15px; line-height: 24px; color: #4A4766"><strong style="color: #1B183B">Solução:</strong> modelos de propensão e segmentação de base, leads distribuídos por desempenho a cada 4 dias, metas proporcionais ao potencial de cada base e IA em tempo real para o vendedor.</p>
+<div class="pz-case-m" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #C42F74">+34%</strong><span class="pz-case-l">vendas por consultor</span></div>
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #C42F74">+55%</strong><span class="pz-case-l">retorno sobre a base</span></div>
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #C42F74">−32%</strong><span class="pz-case-l">no CAC</span></div>
+</div>
+</div>
+</article>
+<article class="pz-lift pz-rv pz-case" style="border-radius: 28px; border: 1px solid #ECEBF2; background: #FBFAFD; overflow: hidden">
+<div style="padding: 28px 30px 22px; background: linear-gradient(135deg,#FFE3BD,#FFF4E5); display: flex; flex-direction: column; gap: 10px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: #FFFFFF; padding: 6px 10px; border-radius: 999px">IA generativa na voz · Banco</span>
+<h3 style="font-size: 24px; line-height: 31px">IA de Voz que resolve de verdade</h3>
+</div>
+<div class="pz-case-b" style="padding: 24px 30px 30px">
+<p style="font-size: 15px; line-height: 24px; color: #4A4766"><strong style="color: #1B183B">Desafio:</strong> atender as chamadas de um grande banco, mantendo o CSAT do atendimento humano.</p>
+<p style="font-size: 15px; line-height: 24px; color: #4A4766"><strong style="color: #1B183B">Solução:</strong> agente de voz com IA generativa atendendo direto as ligações da URA para substituir o 3º e 4º quartil.</p>
+<div class="pz-case-m" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #C27A1A">89%</strong><span class="pz-case-l">resolução nos motivos da IA</span></div>
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #C27A1A">↓ TMA</strong><span class="pz-case-l">menor que o do humano</span></div>
+<div style="background: #FFFFFF; border: 1px solid #ECEBF2; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; gap: 4px"><strong class="pz-case-n" style="color: #C27A1A">= CSAT</strong><span class="pz-case-l">igual ao do humano</span></div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- QUEM SOMOS + PRÊMIOS -->
+<section id="quem" class="pz-sec" style="position: relative; padding: 104px 24px">
+<div aria-hidden="true" class="pz-glow" style="width: 420px; height: 420px; background: #E74690; opacity: .18; right: -120px; bottom: 0"></div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 60px">
+<div class="pz-rv" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 18px">
+<p style="font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C42F74">Quem somos</p>
+<h2 class="pz-h1" style="font-size: 50px; line-height: 56px">Gente que começou no atendimento e nunca saiu dele.</h2>
+</div>
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 18px; font-size: 18px; line-height: 29px; color: #4A4766">
+<p>A Pessoalize nasceu em Florianópolis, de quem conhece o call center por dentro, do lado de quem atende. Por isso a gente cuida do ambiente, do treinamento e das pessoas antes de qualquer planilha.</p>
+<p>Hoje são centenas de profissionais em três estados, atendendo marcas de serviços financeiros, saúde, varejo, educação e aviação.</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px"><div class="pz-lift pz-rv pz-glass" style="border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: #FFB04D"></span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 17px">Prêmio ABT</span><span style="font-size: 14px; line-height: 21px; color: #4A4766">5 conquistas entre 2023 e 2025, incluindo excelência no atendimento personalizado e inclusivo</span></span></div><div class="pz-lift pz-rv pz-glass" style="border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #E74690"></span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 17px">Prêmio Smart Customer</span><span style="font-size: 14px; line-height: 21px; color: #4A4766">1º lugar em Inovação em Relacionamento (2023) e premiado em 2025</span></span></div><div class="pz-lift pz-rv pz-glass" style="border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: #9279E7"></span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 17px">Innovation Latam · Impact</span><span style="font-size: 14px; line-height: 21px; color: #4A4766">1º lugar em Redução das Desigualdades (2023)</span></span></div><div class="pz-lift pz-rv pz-glass" style="border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #2B75E2"></span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 17px">Digital Disruptors</span><span style="font-size: 14px; line-height: 21px; color: #4A4766">1º lugar em Sustainable Business Strategist (2023)</span></span></div><div class="pz-lift pz-rv pz-glass" style="border-radius: 20px; padding: 22px; display: flex; gap: 14px; align-items: flex-start"><span aria-hidden="true" style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: #1B183B"></span><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 17px">100 Open Startups</span><span style="font-size: 14px; line-height: 21px; color: #4A4766">Reconhecida em 2025</span></span></div></div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="pz-sec" style="padding: 40px 24px 104px">
+<div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<h2 class="pz-h1 pz-rv" style="font-size: 44px; line-height: 50px; text-align: center">Perguntas frequentes</h2>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<details class="pz-faq pz-glass pz-rv" style="border-radius: 20px; padding: 0 24px"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 18px">Minha operação não é pequena demais para vocês?<span class="pz-plus" aria-hidden="true" style="flex: none; font-size: 26px; color: #C42F74">+</span></summary><p style="padding: 0 0 22px; font-size: 16px; line-height: 26px; color: #4A4766">Não. A nossa especialidade é dar atenção de verdade a cada operação, das mais enxutas às de centenas de posições.</p></details>
+<details class="pz-faq pz-glass pz-rv" style="border-radius: 20px; padding: 0 24px"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 18px">Vocês usam IA no lugar de pessoas?<span class="pz-plus" aria-hidden="true" style="flex: none; font-size: 26px; color: #C42F74">+</span></summary><p style="padding: 0 0 22px; font-size: 16px; line-height: 26px; color: #4A4766">A IA resolve o que é repetitivo e apoia o time. Quando a conversa pede uma pessoa, ela entra com o histórico completo, sem o cliente precisar repetir nada.</p></details>
+<details class="pz-faq pz-glass pz-rv" style="border-radius: 20px; padding: 0 24px"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 18px">Vocês atendem em Libras e pessoas com deficiência?<span class="pz-plus" aria-hidden="true" style="flex: none; font-size: 26px; color: #C42F74">+</span></summary><p style="padding: 0 0 22px; font-size: 16px; line-height: 26px; color: #4A4766">Sim. Temos uma vertical de acessibilidade com atendimento em Libras feito por profissionais surdos e validação facial assistida por vídeo para pessoas cegas, com deficiência física, autistas, idosas e outros perfis. E este site usa a nossa própria plataforma de acessibilidade: é o botão no canto da tela. </p></details>
+<details class="pz-faq pz-glass pz-rv" style="border-radius: 20px; padding: 0 24px"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 18px">Vocês atendem 24 horas e em outros idiomas?<span class="pz-plus" aria-hidden="true" style="flex: none; font-size: 26px; color: #C42F74">+</span></summary><p style="padding: 0 0 22px; font-size: 16px; line-height: 26px; color: #4A4766">Sim. Operamos 24x7 e atendemos em português, inglês ou espanhol.</p></details>
+<details class="pz-faq pz-glass pz-rv" style="border-radius: 20px; padding: 0 24px"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 18px">Como começa uma parceria?<span class="pz-plus" aria-hidden="true" style="flex: none; font-size: 26px; color: #C42F74">+</span></summary><p style="padding: 0 0 22px; font-size: 16px; line-height: 26px; color: #4A4766">Com uma conversa sobre a sua operação. Depois vêm a imersão, o desenho da operação e a implantação, acompanhada de perto.</p></details>
+</div>
+</div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="pz-sec" style="position: relative; padding: 0 24px 104px">
+<div class="pz-zoom pz-dark" style="position: relative; max-width: 1240px; margin: 0 auto; border-radius: 36px; background: #1B183B; color: #EDECE2; padding: 64px 48px; overflow: hidden; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div aria-hidden="true" class="pz-glow pz-drift" style="width: 420px; height: 420px; background: #E74690; opacity: .3; left: -120px; bottom: -160px"></div>
+<div aria-hidden="true" class="pz-glow" style="width: 380px; height: 380px; background: #FFB04D; opacity: .22; right: 10%; top: -180px"></div>
+<div style="position: relative; flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px">
+<h2 class="pz-h1" style="font-size: 54px; line-height: 60px">Chegou até aqui? Vale uma conversa.</h2>
+<p style="font-size: 19px; line-height: 30px; max-width: 440px; color: rgba(237,236,226,.82)">Escolha o canal que preferir.</p>
+</div>
+<div style="position: relative; flex: 1 1 440px; display: flex; flex-direction: column; gap: 14px">
+<button type="button" data-wa="contato" class="pz-btn" style="display: flex; align-items: center; gap: 18px; text-align: left; padding: 22px 24px; border: 0; border-radius: 22px; background: linear-gradient(100deg,#FFB04D,#E74690 55%,#9279E7); color: #1B183B; font-family: 'Red Hat Display', sans-serif; cursor: pointer">
+<span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: rgba(255,255,255,.45); display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 3px"><strong style="font-family: 'Poppins', sans-serif; font-size: 20px">WhatsApp</strong><span style="font-size: 15px; line-height: 22px">Fale direto com o nosso time.</span></span>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B183B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</button>
+<a href="tel:+5548991289058" class="pz-btn" style="display: flex; align-items: center; gap: 18px; padding: 20px 24px; border-radius: 22px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); color: #EDECE2; text-decoration: none">
+<span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#EDECE2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 3px"><strong style="font-family: 'Poppins', sans-serif; font-size: 19px">Ligar</strong><span style="font-size: 15px; color: rgba(237,236,226,.78)">Fale com o nosso time comercial</span></span>
+</a>
+<a href="mailto:contato@pessoalize.com?subject=Contato%20pelo%20site" class="pz-btn" style="display: flex; align-items: center; gap: 18px; padding: 20px 24px; border-radius: 22px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); color: #EDECE2; text-decoration: none">
+<span style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#EDECE2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 3px"><strong style="font-family: 'Poppins', sans-serif; font-size: 19px">E-mail</strong><span style="font-size: 15px; color: rgba(237,236,226,.78)">contato@pessoalize.com</span></span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- RODAPÉ -->
+<footer id="vagas" class="pz-dark" style="background: #1B183B; color: #EDECE2; padding: 72px 24px 40px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between">
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 18px">
+<img src="/assets/7fb66c25ef.svg" alt="Pessoalize" style="height: 38px; width: auto; align-self: flex-start">
+<p style="font-size: 16px; line-height: 25px; color: rgba(237,236,226,0.75); max-width: 300px">Você é único, a gente também.</p>
+</div>
+<nav aria-label="Rodapé" style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+<a href="#servicos" style="text-decoration: none">O que fazemos</a>
+<a href="#ia" style="text-decoration: none">IA</a>
+<a href="#cases" style="text-decoration: none">Cases</a>
+<a href="#quem" style="text-decoration: none">Quem somos</a>
+<a href="#contato" style="text-decoration: none">Fale com a gente</a>
+</nav>
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 14px">
+<p style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 18px">Trabalhe conosco</p>
+<p style="font-size: 16px; line-height: 25px; color: rgba(237,236,226,0.75)">Quer fazer parte do time? Veja as vagas abertas nas nossas unidades.</p>
+<a href="https://pessoalize.enlizt.me/" target="_blank" rel="noopener" class="pz-btn" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 2px solid #9279E7; color: #EDECE2; font-weight: 700; text-decoration: none">Ver vagas</a>
+</div>
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 23px; color: rgba(237,236,226,0.75)">
+<p style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 18px; color: #EDECE2">Unidades</p>
+<p><strong style="color: #EDECE2">Florianópolis · SC</strong><br>Av. Patrício Caldeira de Andrada, 1144, Capoeiras</p>
+<p><strong style="color: #EDECE2">São Paulo · SP</strong><br>R. Moreira de Godói, 572, Ipiranga</p>
+<p><strong style="color: #EDECE2">Taquari · RS</strong><br>R. Vinte de Setembro, Col. Vinte de Setembro</p>
+</div>
+</div>
+<div style="border-top: 1px solid rgba(237,236,226,0.12); padding-top: 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: rgba(237,236,226,0.65)">
+<p>© 2026 Pessoalize. Todos os direitos reservados.</p>
+<p style="display: flex; flex-wrap: wrap; gap: 6px 18px"><a href="/codigo-de-etica" style="text-decoration: none; color: rgba(237,236,226,0.75)">Código de ética</a><a href="https://pessoalize.trusty.report/" target="_blank" rel="noopener" style="text-decoration: none; color: rgba(237,236,226,0.75)">Canal de denúncias</a><a href="/politica-de-privacidade" style="text-decoration: none; color: rgba(237,236,226,0.75)">Política de privacidade</a><a href="https://www.linkedin.com/company/pessoalize" target="_blank" rel="noopener" style="text-decoration: none; color: rgba(237,236,226,0.75)">LinkedIn</a><a href="https://www.instagram.com/pessoalize/" target="_blank" rel="noopener" style="text-decoration: none; color: rgba(237,236,226,0.75)">Instagram</a></p>
+</div>
+</div>
+</footer>
+
+
+<!-- BOTÃO DO PLUGIN DE ACESSIBILIDADE (Pessoalize Assistive Tools, carregado no componentDidMount com invisible:true) -->
+<button type="button" data-a11y aria-label="Abrir recursos de acessibilidade" title="Recursos de acessibilidade" class="pz-btn" style="position: fixed; left: 20px; bottom: 20px; z-index: 50; width: 56px; height: 56px; border: 3px solid #FFFFFF; border-radius: 50%; background: #6A4FD0; box-shadow: 0 10px 24px rgba(27,24,59,.25); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="6.8" r="1.4" fill="#FFFFFF" stroke="none"/><path d="M6.8 9.6l5.2 1.1 5.2-1.1"/><path d="M12 10.7v3.6"/><path d="M12 14.3l-2.6 4.4"/><path d="M12 14.3l2.6 4.4"/></svg></button>
+
+</div>
+<script>
+(function(){
+  var WA='5548991289058', base='Oi! Vim pelo site da Pessoalize';
+  var msgs={header:base+' e quero conversar sobre a minha operação.',ia:base+' e quero saber como vocês usam IA no atendimento.',contato:base+' e quero falar com o time comercial.'};
+  var input=document.getElementById('pz-desafio');
+  function wa(msg){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');}
+  document.querySelectorAll('[data-wa]').forEach(function(b){b.addEventListener('click',function(){
+    var k=b.getAttribute('data-wa');
+    if(k==='hero'){var q=input?input.value.trim():'';wa(q?base+'. Meu desafio: '+q:base+' e quero conhecer o trabalho de vocês.');}
+    else wa(msgs[k]||base+'.');
+  });});
+  var sugs=['Tenho uma operação de SAC que não engrena…','Quero terceirizar meu inside sales B2B…','Preciso atender clientes em Libras…','Quero usar IA sem perder o atendimento humano…'];
+  var ph=document.getElementById('pz-ph'), pht=document.getElementById('pz-ph-t');
+  if(input&&ph&&pht){
+    var i=0,n=0,del=false,hold=0;
+    var sync=function(){ph.style.display=input.value?'none':'';};
+    input.addEventListener('input',sync);
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){pht.textContent=sugs[0];}
+    else setInterval(function(){
+      var t=sugs[i];
+      if(hold>0){hold--;return;}
+      if(!del){if(n<t.length)n++;else{del=true;hold=34;}}
+      else{if(n>0)n=Math.max(0,n-2);else{del=false;i=(i+1)%sugs.length;hold=6;}}
+      pht.textContent=t.slice(0,n);
+    },55);
+    document.querySelectorAll('[data-sug]').forEach(function(c){c.addEventListener('click',function(){
+      input.value=sugs[+c.getAttribute('data-sug')].replace('…','');sync();input.focus();
+    });});
+    input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();var b=document.querySelector('[data-wa="hero"]');b&&b.click();}});
+  }
+  var burger=document.querySelector('.pz-burger'), nav=document.querySelector('.pz-nav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){var o=nav.classList.toggle('pz-open');burger.setAttribute('aria-expanded',o?'true':'false');burger.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');});
+    nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('pz-open');burger.setAttribute('aria-expanded','false');});});
+  }
+  try{
+    var s=document.createElement('script');s.charset='UTF-8';s.async=true;
+    s.src='https://cdn.acessibilidade.co/plugin/AssistiveWebPlugin.js';
+    s.onload=function(){try{window.assistive.init({invisible:true,btnColor:'6A4FD0',bodyColor:'6A4FD0'});}catch(e){}};
+    document.head.appendChild(s);
+  }catch(e){}
+  document.querySelectorAll('[data-a11y]').forEach(function(b){b.addEventListener('click',function(){try{if(window.ASTV_API)window.ASTV_API.show();}catch(e){}});});
+})();
+
+</script>
+</body>
+</html>
